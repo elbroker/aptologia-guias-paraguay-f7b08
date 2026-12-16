@@ -1,7 +1,7 @@
 {
  "$schema": "https://docs.page/schema.json",
- "name": "Guías de datos de vivienda: Paraguay (853 estudios de Aptología)",
- "description": "853 estudios abiertos de vivienda en Paraguay (Aptología, CC BY 4.0)",
+ "name": "Guías de datos de vivienda: Brasil (1253 estudios de Aptología)",
+ "description": "1253 estudios abiertos de vivienda en Brasil (Aptología, CC BY 4.0)",
  "social": {
   "github": "elbroker/aptologia-guias-paraguay-f7b08"
  },
